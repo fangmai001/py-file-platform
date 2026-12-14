@@ -12,7 +12,7 @@
          刻意不綁在 prefers-color-scheme 上：已儲存的主題會蓋過系統偏好，因此用 media query
          反而會把行動裝置工具列染成錯誤主題的顏色。深色的第一次繪製由下方的 boot script 處理，
          之後就交給 ThemeContext 接手。 -->
-    <meta name="theme-color" content="#f4f5f8" />
+    <meta name="theme-color" content="#f1f5f6" />
     <!-- SiteSettingsContext 會用 browser_title 覆寫它，而後者的預設值就是同一個字串——
          只改這裡會讓 hydration 前後的標題不同步。 -->
     <title>資訊消息平台</title>
@@ -34,7 +34,7 @@
           if (dark) {
             var meta = document.querySelector('meta[name="theme-color"]');
             // 深色的 --canvas；ThemeContext 掛載後會從 stylesheet 重新讀一次。
-            if (meta) meta.content = "#1c1d21";
+            if (meta) meta.content = "#040707";
           }
         } catch (e) {
           /* localStorage 無法使用（無痕模式）；退回淺色的預設值 */
