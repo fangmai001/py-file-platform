@@ -461,7 +461,7 @@ Vite + React 19 + TypeScript + `react-router-dom` v7。路由定義在 `App.tsx`
 
 - **Surfaces。** `--canvas` 是內容 sheet **之外**的頁面底色（也就是 `:root` 設為 `background` 的那個）；
   `--background` 與 `--card` 則是 sheet 本身與其上的卡片。這些中性色並非純灰：它們帶有 0.005–0.014 的
-  primary 色相彩度，才不會在藍色 primary 旁邊看起來像死灰。任何新的中性色都必須以同樣方式調配。
+  primary 色相彩度，才不會在青綠色 primary 旁邊看起來像死灰。任何新的中性色都必須以同樣方式調配。
 - **Elevation。** 三個階層，`--elevation-1/2/3`。`@theme inline` 區塊把內建的 shadow 尺標重新對應到
   它們，因此 `shadow-xs`／`shadow-sm` → 第 1 階、`shadow-md` → 第 2 階、`shadow-lg` 以上 → 第 3 階，
   而且全部自動具備主題感知。深色模式下每一階還會多帶一條 inset 的頂部細線，因為黑色的投影在近黑色的
